@@ -1,0 +1,22 @@
+
+TELECOM CUSTOMER CHURN BUSINESS INSIGHTS
+
+Total Customers: 7043
+
+Churned Customers: 1869
+
+Active Customers: 5174
+
+Churn Rate: 26.54%
+
+Average Monthly Charges: 64.76
+
+Average Customer Tenure: 32.37 months
+
+Highest Churn Contract: Month-to-month
+
+Highest Churn Payment Method: Electronic check
+
+Highest Churn Internet Service: Fiber optic
+
+Average Total Charges: 2279.73
